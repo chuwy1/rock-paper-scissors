@@ -9,6 +9,17 @@ const getComputerChoice = () => {
     }
 }
 
-console.log(getComputerChoice())
-console.log(getComputerChoice())
-console.log(getComputerChoice())
+const getHumanChoice = () => {
+    const choice = prompt("rock, paper or scissors?: ").toLowerCase();
+    if (choice === "rock") {
+        return choice
+    } else if (choice === "paper") {
+        return choice
+    } else if (choice === "scissors") {
+        return choice
+    } else {
+        return "Invalid Choice"
+    }
+}
+
+console.log(getHumanChoice())
